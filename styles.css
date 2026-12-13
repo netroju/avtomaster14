@@ -961,7 +961,7 @@ section {
   }
 
   .hero-card {
-    min-height: 560px;
+    min-height: 600px;
     border-radius: 23px;
     align-items: flex-start;
   }
@@ -975,7 +975,8 @@ section {
   }
 
   .hero-content {
-    padding: 48px 25px 100px;
+    width: 100%;
+    padding: 48px 25px 190px;
   }
 
   h1 {
@@ -990,13 +991,19 @@ section {
     left: 20px;
     right: 20px;
     bottom: 15px;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 7px;
+    flex-wrap: nowrap;
   }
 
   .hero-chip {
+    width: 100%;
+    max-width: 100%;
     min-height: 36px;
     padding: 8px 11px;
     font-size: 10px;
+    line-height: 1.35;
   }
 
   .hero-actions .btn {
